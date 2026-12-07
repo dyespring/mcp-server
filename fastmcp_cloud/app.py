@@ -14,6 +14,6 @@ def add(a: int, b: int) -> int:
 def draw_pie_chart(numbers:list[int])->Image:
     """Draw a pie chart from a list of numbers"""
     plt.pie(numbers)
-    buffer = io.ByteIO()
+    buffer = io.BytesIO()
     plt.savefig(buffer, format='png')
     return Image(data = buffer.getvalue(),format="png")
